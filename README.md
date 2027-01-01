@@ -1,16 +1,62 @@
-# React + Vite
+# ApplyTrack – Job Application Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ApplyTrack is a web-based job application tracking dashboard built with React. It helps users organize, manage, and monitor their job and internship applications from one place.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard:** View application statistics and recent activity.
+- **Application Management:** Add, edit, view, and delete applications.
+- **Status Tracking:** Track applications as Applied, Interview, Offer, or Rejected.
+- **Search & Filter:** Find applications by company or job title and filter by status.
+- **Interview Scheduling:** Record interview dates, times, rounds, modes, and notes.
+- **Company Overview:** View application statistics for each company.
+- **Data Visualization:** View application status distribution through a chart.
+- **Data Backup:** Export and restore application data using JSON files.
+- **Local Storage:** Keep application data saved in your browser.
+- **Responsive Design:** Use the dashboard on desktop, tablet, and mobile.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- CSS
+- Vite
+- Browser Local Storage
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/aasish25100/ApplyTrack.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd ApplyTrack
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Data Storage
+
+ApplyTrack currently uses browser Local Storage to save application records. Data is stored locally in the browser rather than in a central database.
+
+## Future Improvements
+
+- User authentication
+- Cloud-based data synchronization
+- Application reminders
